@@ -42,7 +42,7 @@ window.OVERLAY_CONFIG = {
 	leaves: {
 		count: 60,
 		minSize: 8,
-		maxSize: 22,
+		maxSize: 28,
 		minSpeed: 0.5,
 		maxSpeed: 3,
 		colors: ['#d35400', '#e67e22', '#f39c12', '#c0392b', '#8e5a2b', '#b8860b']
@@ -79,13 +79,13 @@ window.OVERLAY_CONFIG = {
 	// Light strings: spacing, bulb dimensions, and inset are in pixels.
 	'xmas-lights': {
 		sides: 'top', // 'all' or 'top'
-		wireColor: '#222222',
-		holderColor: '#222222',
+		wireColor: '#063510',
+		holderColor: '#063510',
 		spacing: 104,
 		bulbWidth: 16,
 		bulbHeight: 32,
 		inset: 5,
-		colors: ['#f70000', '#0fcc28', '#ffff'],
+		colors: ['#f70000', '#0fcc28', '#0d9cd4'],
 		twinkle: true
 	},
 
