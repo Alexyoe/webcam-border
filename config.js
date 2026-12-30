@@ -117,6 +117,18 @@ window.OVERLAY_CONFIG = {
 		colors: ['#e87924', '#eebc38', '#c94b32', '#b98532'],
 		veinColor: '#79401f',
 		twinkle: true
+	},
+
+	'new-year-lights': {
+		sides: 'top', // 'all' or 'top'
+		wireColor: '#967447',
+		spacing: 86,
+		bulbSize: 14,
+		inset: 12,
+		colors: ['#ffdb91', '#ffca70', '#ffe6ad'],
+		bannerText: 'Happy New Year', // Set to '' for the gold strand alone.
+		letterSize: 48,
+		twinkle: true
 	}
 }
 

@@ -18,6 +18,15 @@ You can also enable **Local file** in OBS and select `index.html` directly.
 
 ## Customize
 
+Use `?effect=new-year-lights` for a draped strand of warm gold bulbs with
+illuminated “Happy New Year” lettering at the top center. Use
+`?frame=none&effect=new-year-lights` to show the lights on their own. In the
+`'new-year-lights'` block in `config.js`, set `bannerText` to change the message
+or clear it for bulbs alone. Set `letterSize` for the maximum letter size in
+pixels and `sides: 'all'` to extend the top strand around the frame. The same block
+controls `spacing`, `bulbSize`, `inset`, `wireColor`, `colors`, and `twinkle`.
+Reduced-motion preferences keep the bulbs steady.
+
 Use `?frame=win98` for a Windows 98-style beveled window border and blue
 title bar with decorative minimize, maximize, and close buttons. The camera
 opening stays transparent and the frame fits the browser source dimensions.
