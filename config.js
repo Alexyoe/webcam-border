@@ -19,7 +19,7 @@ window.OVERLAY_CONFIG = {
 
 	// Windows 98 frame sizes are in pixels.
 	win98: {
-		title: 'The Yoedog Show - Live!',
+		title: '⠀The Yoedog Show is Live!',
 		borderWidth: 16,
 		titleBarHeight: 52,
 		fontSize: 64,

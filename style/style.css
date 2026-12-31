@@ -78,13 +78,11 @@ body {
 }
 
 .win98-icon {
-	box-sizing: border-box;
-	width: calc(var(--win98-font-size, 16px) + 4px);
-	height: calc(var(--win98-font-size, 16px) + 2px);
+	width: 1.5em;
+	height: 1em;
 	flex-shrink: 0;
-	border: 1px solid #000;
-	background: linear-gradient(#000080 0 3px, #fff 3px);
-	box-shadow: inset 1px 1px #c0c0c0;
+	/* Scale the visible artwork past the PNG's transparent padding. */
+	background: url('../assets/TwitchDog.png') 42% 46% / auto 175% no-repeat;
 }
 
 .win98-controls { display: flex; gap: 2px; }
