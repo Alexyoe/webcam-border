@@ -19,10 +19,11 @@ window.OVERLAY_CONFIG = {
 
 	// Windows 98 frame sizes are in pixels.
 	win98: {
-		title: '⠀The Yoedog Show is Live!',
+		title: 'Yoedog-Webcam.exe',
 		borderWidth: 16,
 		titleBarHeight: 52,
 		fontSize: 64,
+		iconPadding: 5, // Extra space on each side of the corner icon
 		buttonSize: 44, // Button height
 		buttonWidth: 48,
 		gradientStart: '#000080',

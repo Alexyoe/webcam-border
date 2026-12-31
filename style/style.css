@@ -80,6 +80,7 @@ body {
 .win98-icon {
 	width: 1.5em;
 	height: 1em;
+	margin-inline: var(--win98-icon-padding, 0px);
 	flex-shrink: 0;
 	/* Scale the visible artwork past the PNG's transparent padding. */
 	background: url('../assets/TwitchDog.png') 42% 46% / auto 175% no-repeat;

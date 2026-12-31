@@ -13,6 +13,7 @@
 			['--win98-border', config.win98.borderWidth, 8, 2],
 			['--win98-title-height', config.win98.titleBarHeight, 32, 16],
 			['--win98-font-size', config.win98.fontSize, 16, 8],
+			['--win98-icon-padding', config.win98.iconPadding, 0, 0],
 			['--win98-button-size', config.win98.buttonSize, 22, 12],
 			['--win98-button-width', config.win98.buttonWidth ?? config.win98.buttonSize, 22, 12]
 		]) {
